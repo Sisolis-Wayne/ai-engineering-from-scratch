@@ -1,0 +1,4 @@
+# Model checkpoint files
+*.pt
+*.pth
+*.safetensors
